@@ -1,6 +1,6 @@
 # Chess Game (Multiplayer)
 
-> **Browser preview:** [Playable chessboard preview](https://alishah1029384756.github.io/AliShah1029384756/demos/#chess) — standalone sample-data preview; not connected to the original backend.
+> **Browser preview:** [Playable chessboard preview](https://alishah1029384756.github.io/AliShah1029384756/demos/university-chess-game/) — standalone sample-data preview; not connected to the original backend.
 
 
 ![Course](https://img.shields.io/badge/Course-Computer%20Networks-0ea5e9)
